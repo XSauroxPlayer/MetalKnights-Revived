@@ -1,0 +1,17 @@
+# The game, its installers and everything taken from them: never commit them.
+# The playable game is published as a release asset instead.
+*.Zip
+*.zip
+*Setup*.exe
+gold/
+game/
+decomp/
+ghidra_project/
+pagamento.pdf
+
+# build output, test runs, temporary files
+wrapper/build/
+dist/
+logs/
+scratch/
+__pycache__/
